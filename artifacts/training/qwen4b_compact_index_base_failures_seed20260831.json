@@ -1,0 +1,926 @@
+{
+  "selection": "base_greedy_failures_only",
+  "train_file": "/media/amers/SSD_part1/whx/LLM_learn/agentic_RL/SQLAgent_RL/queryforge_v2/artifacts/task_sets/northwind_structured_v4_clear_language/northwind_train.jsonl",
+  "seed": 20260831,
+  "schema_mode": "compact-index",
+  "task_ids": [
+    "northwind_structured_v4_clear_language_train_00064",
+    "northwind_structured_v4_clear_language_train_00010",
+    "northwind_structured_v4_clear_language_train_00041",
+    "northwind_structured_v4_clear_language_train_00079",
+    "northwind_structured_v4_clear_language_train_00101",
+    "northwind_structured_v4_clear_language_train_00115",
+    "northwind_structured_v4_clear_language_train_00024",
+    "northwind_structured_v4_clear_language_train_00104",
+    "northwind_structured_v4_clear_language_train_00021",
+    "northwind_structured_v4_clear_language_train_00027",
+    "northwind_structured_v4_clear_language_train_00049",
+    "northwind_structured_v4_clear_language_train_00109",
+    "northwind_structured_v4_clear_language_train_00068",
+    "northwind_structured_v4_clear_language_train_00007",
+    "northwind_structured_v4_clear_language_train_00123",
+    "northwind_structured_v4_clear_language_train_00139",
+    "northwind_structured_v4_clear_language_train_00056",
+    "northwind_structured_v4_clear_language_train_00111",
+    "northwind_structured_v4_clear_language_train_00128",
+    "northwind_structured_v4_clear_language_train_00073",
+    "northwind_structured_v4_clear_language_train_00032",
+    "northwind_structured_v4_clear_language_train_00013",
+    "northwind_structured_v4_clear_language_train_00108",
+    "northwind_structured_v4_clear_language_train_00042",
+    "northwind_structured_v4_clear_language_train_00070",
+    "northwind_structured_v4_clear_language_train_00051",
+    "northwind_structured_v4_clear_language_train_00069",
+    "northwind_structured_v4_clear_language_train_00119",
+    "northwind_structured_v4_clear_language_train_00096",
+    "northwind_structured_v4_clear_language_train_00033",
+    "northwind_structured_v4_clear_language_train_00066",
+    "northwind_structured_v4_clear_language_train_00040",
+    "northwind_structured_v4_clear_language_train_00124",
+    "northwind_structured_v4_clear_language_train_00133",
+    "northwind_structured_v4_clear_language_train_00074",
+    "northwind_structured_v4_clear_language_train_00008",
+    "northwind_structured_v4_clear_language_train_00052",
+    "northwind_structured_v4_clear_language_train_00017",
+    "northwind_structured_v4_clear_language_train_00037",
+    "northwind_structured_v4_clear_language_train_00063",
+    "northwind_structured_v4_clear_language_train_00087",
+    "northwind_structured_v4_clear_language_train_00132",
+    "northwind_structured_v4_clear_language_train_00113",
+    "northwind_structured_v4_clear_language_train_00001",
+    "northwind_structured_v4_clear_language_train_00046",
+    "northwind_structured_v4_clear_language_train_00116",
+    "northwind_structured_v4_clear_language_train_00061",
+    "northwind_structured_v4_clear_language_train_00028",
+    "northwind_structured_v4_clear_language_train_00004",
+    "northwind_structured_v4_clear_language_train_00121",
+    "northwind_structured_v4_clear_language_train_00131",
+    "northwind_structured_v4_clear_language_train_00038",
+    "northwind_structured_v4_clear_language_train_00107",
+    "northwind_structured_v4_clear_language_train_00067",
+    "northwind_structured_v4_clear_language_train_00060",
+    "northwind_structured_v4_clear_language_train_00137",
+    "northwind_structured_v4_clear_language_train_00100",
+    "northwind_structured_v4_clear_language_train_00048",
+    "northwind_structured_v4_clear_language_train_00112",
+    "northwind_structured_v4_clear_language_train_00036",
+    "northwind_structured_v4_clear_language_train_00076",
+    "northwind_structured_v4_clear_language_train_00019",
+    "northwind_structured_v4_clear_language_train_00055",
+    "northwind_structured_v4_clear_language_train_00025",
+    "northwind_structured_v4_clear_language_train_00129",
+    "northwind_structured_v4_clear_language_train_00117",
+    "northwind_structured_v4_clear_language_train_00009",
+    "northwind_structured_v4_clear_language_train_00088",
+    "northwind_structured_v4_clear_language_train_00092",
+    "northwind_structured_v4_clear_language_train_00091",
+    "northwind_structured_v4_clear_language_train_00022",
+    "northwind_structured_v4_clear_language_train_00071",
+    "northwind_structured_v4_clear_language_train_00043",
+    "northwind_structured_v4_clear_language_train_00047",
+    "northwind_structured_v4_clear_language_train_00130",
+    "northwind_structured_v4_clear_language_train_00118"
+  ],
+  "audit": [
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00064",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00010",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00041",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00079",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00101",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00115",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00062",
+      "base_greedy_success": true,
+      "query_shape": "average_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00024",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00104",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00021",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00075",
+      "base_greedy_success": true,
+      "query_shape": "average_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00027",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00049",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00109",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00068",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00007",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00123",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00139",
+      "base_greedy_success": false,
+      "query_shape": "average_price_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00056",
+      "base_greedy_success": false,
+      "query_shape": "freight_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00111",
+      "base_greedy_success": false,
+      "query_shape": "freight_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00128",
+      "base_greedy_success": false,
+      "query_shape": "freight_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00073",
+      "base_greedy_success": false,
+      "query_shape": "freight_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00032",
+      "base_greedy_success": false,
+      "query_shape": "freight_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00013",
+      "base_greedy_success": false,
+      "query_shape": "freight_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00108",
+      "base_greedy_success": false,
+      "query_shape": "freight_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00058",
+      "base_greedy_success": true,
+      "query_shape": "highest_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00042",
+      "base_greedy_success": false,
+      "query_shape": "highest_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00003",
+      "base_greedy_success": true,
+      "query_shape": "highest_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00106",
+      "base_greedy_success": true,
+      "query_shape": "highest_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00070",
+      "base_greedy_success": false,
+      "query_shape": "highest_price_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00097",
+      "base_greedy_success": true,
+      "query_shape": "order_count_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00140",
+      "base_greedy_success": true,
+      "query_shape": "order_count_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00039",
+      "base_greedy_success": true,
+      "query_shape": "order_count_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00120",
+      "base_greedy_success": true,
+      "query_shape": "order_count_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00059",
+      "base_greedy_success": true,
+      "query_shape": "order_count_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00077",
+      "base_greedy_success": true,
+      "query_shape": "order_count_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00011",
+      "base_greedy_success": true,
+      "query_shape": "order_count_by_customer_country",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00051",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00069",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00016",
+      "base_greedy_success": true,
+      "query_shape": "order_count_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00119",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00096",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00033",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_employee",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00020",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00094",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00078",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00045",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00031",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00005",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00098",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00114",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00127",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00084",
+      "base_greedy_success": true,
+      "query_shape": "product_count_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00066",
+      "base_greedy_success": false,
+      "query_shape": "product_count_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00040",
+      "base_greedy_success": false,
+      "query_shape": "product_count_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00054",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00110",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00072",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00006",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00026",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00124",
+      "base_greedy_success": false,
+      "query_shape": "product_list_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00103",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00012",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00133",
+      "base_greedy_success": false,
+      "query_shape": "product_list_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00034",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00085",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00065",
+      "base_greedy_success": true,
+      "query_shape": "product_list_by_supplier",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00099",
+      "base_greedy_success": true,
+      "query_shape": "reorder_level_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00074",
+      "base_greedy_success": false,
+      "query_shape": "reorder_level_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00030",
+      "base_greedy_success": true,
+      "query_shape": "reorder_level_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00008",
+      "base_greedy_success": false,
+      "query_shape": "reorder_level_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00052",
+      "base_greedy_success": false,
+      "query_shape": "reorder_level_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00082",
+      "base_greedy_success": true,
+      "query_shape": "stock_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00018",
+      "base_greedy_success": true,
+      "query_shape": "stock_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00057",
+      "base_greedy_success": true,
+      "query_shape": "stock_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00095",
+      "base_greedy_success": true,
+      "query_shape": "stock_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00023",
+      "base_greedy_success": true,
+      "query_shape": "stock_by_category",
+      "difficulty": "medium"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00017",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00037",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00063",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00087",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00132",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00105",
+      "base_greedy_success": true,
+      "query_shape": "average_freight_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00113",
+      "base_greedy_success": false,
+      "query_shape": "average_freight_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00002",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_city",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00134",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_city",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00086",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_city",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00122",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_city",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00089",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_city",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00029",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_city",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00050",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_city",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00001",
+      "base_greedy_success": false,
+      "query_shape": "customer_count_by_contact_title",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00046",
+      "base_greedy_success": false,
+      "query_shape": "customer_count_by_contact_title",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00044",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_contact_title",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00090",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_contact_title",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00135",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_contact_title",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00083",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_contact_title",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00125",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_contact_title",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00081",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00126",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00035",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00015",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00102",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00053",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00136",
+      "base_greedy_success": true,
+      "query_shape": "customer_count_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00093",
+      "base_greedy_success": true,
+      "query_shape": "customer_list_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00116",
+      "base_greedy_success": false,
+      "query_shape": "customer_list_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00138",
+      "base_greedy_success": true,
+      "query_shape": "customer_list_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00061",
+      "base_greedy_success": false,
+      "query_shape": "customer_list_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00028",
+      "base_greedy_success": false,
+      "query_shape": "customer_list_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00014",
+      "base_greedy_success": true,
+      "query_shape": "customer_list_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00080",
+      "base_greedy_success": true,
+      "query_shape": "customer_list_by_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00004",
+      "base_greedy_success": false,
+      "query_shape": "latest_order_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00121",
+      "base_greedy_success": false,
+      "query_shape": "latest_order_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00131",
+      "base_greedy_success": false,
+      "query_shape": "latest_order_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00038",
+      "base_greedy_success": false,
+      "query_shape": "latest_order_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00107",
+      "base_greedy_success": false,
+      "query_shape": "latest_order_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00067",
+      "base_greedy_success": false,
+      "query_shape": "latest_order_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00060",
+      "base_greedy_success": false,
+      "query_shape": "latest_order_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00137",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00100",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00048",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00112",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00036",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00076",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00019",
+      "base_greedy_success": false,
+      "query_shape": "order_count_by_ship_country",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00055",
+      "base_greedy_success": false,
+      "query_shape": "orders_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00025",
+      "base_greedy_success": false,
+      "query_shape": "orders_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00129",
+      "base_greedy_success": false,
+      "query_shape": "orders_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00117",
+      "base_greedy_success": false,
+      "query_shape": "orders_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00009",
+      "base_greedy_success": false,
+      "query_shape": "orders_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00088",
+      "base_greedy_success": false,
+      "query_shape": "orders_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00092",
+      "base_greedy_success": false,
+      "query_shape": "orders_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00091",
+      "base_greedy_success": false,
+      "query_shape": "total_freight_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00022",
+      "base_greedy_success": false,
+      "query_shape": "total_freight_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00071",
+      "base_greedy_success": false,
+      "query_shape": "total_freight_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00043",
+      "base_greedy_success": false,
+      "query_shape": "total_freight_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00047",
+      "base_greedy_success": false,
+      "query_shape": "total_freight_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00130",
+      "base_greedy_success": false,
+      "query_shape": "total_freight_by_customer",
+      "difficulty": "easy"
+    },
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00118",
+      "base_greedy_success": false,
+      "query_shape": "total_freight_by_customer",
+      "difficulty": "easy"
+    }
+  ]
+}

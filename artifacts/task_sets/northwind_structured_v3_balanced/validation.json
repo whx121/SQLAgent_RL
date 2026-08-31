@@ -1,0 +1,1105 @@
+{
+  "passed": 220,
+  "tasks": [
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00001",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00002",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00003",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00004",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00005",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00006",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00007",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00008",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00009",
+      "status": "passed",
+      "row_count": 2
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00010",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00011",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00012",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00013",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00014",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00015",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00016",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00017",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00018",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00019",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00020",
+      "status": "passed",
+      "row_count": 2
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00021",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00022",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00023",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00024",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00025",
+      "status": "passed",
+      "row_count": 4
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00026",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00027",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00028",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00029",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00030",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00031",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00032",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00033",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00034",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00035",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00036",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00037",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00038",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00039",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_compositional_ood_00040",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00001",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00002",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00003",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00004",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00005",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00006",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00007",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00008",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00009",
+      "status": "passed",
+      "row_count": 12
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00010",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00011",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00012",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00013",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00014",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00015",
+      "status": "passed",
+      "row_count": 2
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00016",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00017",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00018",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00019",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00020",
+      "status": "passed",
+      "row_count": 7
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00021",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00022",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00023",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00024",
+      "status": "passed",
+      "row_count": 4
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00025",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00026",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00027",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00028",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00029",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00030",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00031",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00032",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00033",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00034",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00035",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00036",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00037",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00038",
+      "status": "passed",
+      "row_count": 4
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00039",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_iid_test_00040",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00001",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00002",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00003",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00004",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00005",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00006",
+      "status": "passed",
+      "row_count": 10
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00007",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00008",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00009",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00010",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00011",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00012",
+      "status": "passed",
+      "row_count": 4
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00013",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00014",
+      "status": "passed",
+      "row_count": 5
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00015",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00016",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00017",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00018",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00019",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00020",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00021",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00022",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00023",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00024",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00025",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00026",
+      "status": "passed",
+      "row_count": 13
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00027",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00028",
+      "status": "passed",
+      "row_count": 11
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00029",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00030",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00031",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00032",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00033",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00034",
+      "status": "passed",
+      "row_count": 2
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00035",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00036",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00037",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00038",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00039",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00040",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00041",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00042",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00043",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00044",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00045",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00046",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00047",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00048",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00049",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00050",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00051",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00052",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00053",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00054",
+      "status": "passed",
+      "row_count": 12
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00055",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00056",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00057",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00058",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00059",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00060",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00061",
+      "status": "passed",
+      "row_count": 2
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00062",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00063",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00064",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00065",
+      "status": "passed",
+      "row_count": 2
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00066",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00067",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00068",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00069",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00070",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00071",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00072",
+      "status": "passed",
+      "row_count": 7
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00073",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00074",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00075",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00076",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00077",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00078",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00079",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00080",
+      "status": "passed",
+      "row_count": 11
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00081",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00082",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00083",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00084",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00085",
+      "status": "passed",
+      "row_count": 3
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00086",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00087",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00088",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00089",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00090",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00091",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00092",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00093",
+      "status": "passed",
+      "row_count": 3
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00094",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00095",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00096",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00097",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00098",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00099",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00100",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00101",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00102",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00103",
+      "status": "passed",
+      "row_count": 3
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00104",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00105",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00106",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00107",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00108",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00109",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00110",
+      "status": "passed",
+      "row_count": 12
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00111",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00112",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00113",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00114",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00115",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00116",
+      "status": "passed",
+      "row_count": 3
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00117",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00118",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00119",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00120",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00121",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00122",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00123",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00124",
+      "status": "passed",
+      "row_count": 3
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00125",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00126",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00127",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00128",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00129",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00130",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00131",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00132",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00133",
+      "status": "passed",
+      "row_count": 2
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00134",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00135",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00136",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00137",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00138",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00139",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_structured_v3_balanced_train_00140",
+      "status": "passed",
+      "row_count": 1
+    }
+  ]
+}

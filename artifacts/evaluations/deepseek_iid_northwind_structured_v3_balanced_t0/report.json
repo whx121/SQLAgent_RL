@@ -1,0 +1,24 @@
+{
+  "run_name": "deepseek_iid_northwind_structured_v3_balanced_t0",
+  "runner": "deepseek_independent_validation",
+  "created_at_utc": "2026-08-29T03:16:10.659718+00:00",
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com/v1",
+  "temperature": 0.0,
+  "max_steps": 8,
+  "dataset_file": "D:\\经纬恒润实习\\ModelBase_AI_LST_V1_Development\\ModelBase_AI_LST_V1_Development\\AgenticRL\\Ag_RLV2\\queryforge_v2\\artifacts\\task_sets\\northwind_structured_v3_balanced\\northwind_iid_test.jsonl",
+  "dataset_sha256": "15b09edde499fa95ec2302f157ec934edb17438c0954125fc2bd14c550ea2d6f",
+  "expected_split": "iid_test",
+  "trace_file": "D:\\经纬恒润实习\\ModelBase_AI_LST_V1_Development\\ModelBase_AI_LST_V1_Development\\AgenticRL\\Ag_RLV2\\queryforge_v2\\artifacts\\evaluations\\deepseek_iid_northwind_structured_v3_balanced_t0\\traces.jsonl",
+  "episodes": 40,
+  "final_success_rate": 0.975,
+  "protocol_valid_rate": 1.0,
+  "schema_first_rate": 1.0,
+  "valid_sql_rate": 1.0,
+  "invalid_action_rate": 0.0,
+  "average_tool_steps": 3.0,
+  "status_counts": {
+    "success": 39,
+    "wrong_answer": 1
+  }
+}

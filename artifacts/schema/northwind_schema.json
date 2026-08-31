@@ -1,0 +1,667 @@
+{
+  "Categories": {
+    "columns": [
+      {
+        "name": "CategoryID",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": true
+      },
+      {
+        "name": "CategoryName",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Description",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Picture",
+        "type": "BLOB",
+        "not_null": false,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": []
+  },
+  "CustomerCustomerDemo": {
+    "columns": [
+      {
+        "name": "CustomerID",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "CustomerTypeID",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": true
+      }
+    ],
+    "foreign_keys": [
+      {
+        "from": "CustomerTypeID",
+        "to_table": "CustomerDemographics",
+        "to_column": "CustomerTypeID"
+      },
+      {
+        "from": "CustomerID",
+        "to_table": "Customers",
+        "to_column": "CustomerID"
+      }
+    ]
+  },
+  "CustomerDemographics": {
+    "columns": [
+      {
+        "name": "CustomerTypeID",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "CustomerDesc",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": []
+  },
+  "Customers": {
+    "columns": [
+      {
+        "name": "CustomerID",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": true
+      },
+      {
+        "name": "CompanyName",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ContactName",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ContactTitle",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Address",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "City",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Region",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "PostalCode",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Country",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Phone",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Fax",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": []
+  },
+  "EmployeeTerritories": {
+    "columns": [
+      {
+        "name": "EmployeeID",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "TerritoryID",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": true
+      }
+    ],
+    "foreign_keys": [
+      {
+        "from": "TerritoryID",
+        "to_table": "Territories",
+        "to_column": "TerritoryID"
+      },
+      {
+        "from": "EmployeeID",
+        "to_table": "Employees",
+        "to_column": "EmployeeID"
+      }
+    ]
+  },
+  "Employees": {
+    "columns": [
+      {
+        "name": "EmployeeID",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": true
+      },
+      {
+        "name": "LastName",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "FirstName",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Title",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "TitleOfCourtesy",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "BirthDate",
+        "type": "DATE",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "HireDate",
+        "type": "DATE",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Address",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "City",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Region",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "PostalCode",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Country",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "HomePhone",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Extension",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Photo",
+        "type": "BLOB",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Notes",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ReportsTo",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "PhotoPath",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": [
+      {
+        "from": "ReportsTo",
+        "to_table": "Employees",
+        "to_column": "EmployeeID"
+      }
+    ]
+  },
+  "Order Details": {
+    "columns": [
+      {
+        "name": "OrderID",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "ProductID",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "UnitPrice",
+        "type": "NUMERIC",
+        "not_null": true,
+        "primary_key": false
+      },
+      {
+        "name": "Quantity",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": false
+      },
+      {
+        "name": "Discount",
+        "type": "REAL",
+        "not_null": true,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": [
+      {
+        "from": "ProductID",
+        "to_table": "Products",
+        "to_column": "ProductID"
+      },
+      {
+        "from": "OrderID",
+        "to_table": "Orders",
+        "to_column": "OrderID"
+      }
+    ]
+  },
+  "Orders": {
+    "columns": [
+      {
+        "name": "OrderID",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "CustomerID",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "EmployeeID",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "OrderDate",
+        "type": "DATETIME",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "RequiredDate",
+        "type": "DATETIME",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ShippedDate",
+        "type": "DATETIME",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ShipVia",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Freight",
+        "type": "NUMERIC",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ShipName",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ShipAddress",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ShipCity",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ShipRegion",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ShipPostalCode",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ShipCountry",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": [
+      {
+        "from": "ShipVia",
+        "to_table": "Shippers",
+        "to_column": "ShipperID"
+      },
+      {
+        "from": "CustomerID",
+        "to_table": "Customers",
+        "to_column": "CustomerID"
+      },
+      {
+        "from": "EmployeeID",
+        "to_table": "Employees",
+        "to_column": "EmployeeID"
+      }
+    ]
+  },
+  "Products": {
+    "columns": [
+      {
+        "name": "ProductID",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "ProductName",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": false
+      },
+      {
+        "name": "SupplierID",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "CategoryID",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "QuantityPerUnit",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "UnitPrice",
+        "type": "NUMERIC",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "UnitsInStock",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "UnitsOnOrder",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ReorderLevel",
+        "type": "INTEGER",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Discontinued",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": [
+      {
+        "from": "SupplierID",
+        "to_table": "Suppliers",
+        "to_column": "SupplierID"
+      },
+      {
+        "from": "CategoryID",
+        "to_table": "Categories",
+        "to_column": "CategoryID"
+      }
+    ]
+  },
+  "Regions": {
+    "columns": [
+      {
+        "name": "RegionID",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "RegionDescription",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": []
+  },
+  "Shippers": {
+    "columns": [
+      {
+        "name": "ShipperID",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "CompanyName",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": false
+      },
+      {
+        "name": "Phone",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": []
+  },
+  "Suppliers": {
+    "columns": [
+      {
+        "name": "SupplierID",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "CompanyName",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": false
+      },
+      {
+        "name": "ContactName",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "ContactTitle",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Address",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "City",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Region",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "PostalCode",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Country",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Phone",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "Fax",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      },
+      {
+        "name": "HomePage",
+        "type": "TEXT",
+        "not_null": false,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": []
+  },
+  "Territories": {
+    "columns": [
+      {
+        "name": "TerritoryID",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": true
+      },
+      {
+        "name": "TerritoryDescription",
+        "type": "TEXT",
+        "not_null": true,
+        "primary_key": false
+      },
+      {
+        "name": "RegionID",
+        "type": "INTEGER",
+        "not_null": true,
+        "primary_key": false
+      }
+    ],
+    "foreign_keys": [
+      {
+        "from": "RegionID",
+        "to_table": "Regions",
+        "to_column": "RegionID"
+      }
+    ]
+  }
+}

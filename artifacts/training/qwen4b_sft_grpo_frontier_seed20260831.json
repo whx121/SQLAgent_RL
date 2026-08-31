@@ -1,0 +1,23 @@
+{
+  "selection": "base_greedy_failure_and_sft_group_success_failure_mixture",
+  "train_file": "/media/amers/SSD_part1/whx/LLM_learn/agentic_RL/SQLAgent_RL/queryforge_v2/artifacts/task_sets/northwind_structured_v4_clear_language/northwind_train.jsonl",
+  "seed": 20260831,
+  "group_size": 8,
+  "temperature": 1.0,
+  "task_ids": [],
+  "audit": [
+    {
+      "task_id": "northwind_structured_v4_clear_language_train_00064",
+      "query_shape": "average_freight_by_employee",
+      "difficulty": "medium",
+      "base_greedy_success": false,
+      "sft_sample_successes": 8,
+      "sft_sample_success_rate": 1.0,
+      "reward_min": 1.01,
+      "reward_max": 1.1500000000000001,
+      "valid_sql_rate": 1.0,
+      "json_valid_rate": 1.0,
+      "accepted": false
+    }
+  ]
+}

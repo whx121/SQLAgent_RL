@@ -1,0 +1,44 @@
+{
+  "history": [
+    {
+      "step": 1,
+      "task_id": "northwind_structured_v4_clear_language_train_00001",
+      "rewards": [
+        1.059999942779541,
+        1.149999976158142,
+        1.059999942779541,
+        1.1299999952316284
+      ],
+      "reward_std": 0.04062021151185036,
+      "update_applied": true,
+      "loss": 0.18825148133670583,
+      "grad_norm": 0.16190055012702942,
+      "peak_memory_mib": 6597.2
+    },
+    {
+      "step": 2,
+      "task_id": "northwind_structured_v4_clear_language_train_00002",
+      "rewards": [
+        -0.5,
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "reward_std": 0.0,
+      "update_applied": false
+    },
+    {
+      "step": 3,
+      "task_id": "northwind_structured_v4_clear_language_train_00003",
+      "rewards": [
+        -0.5,
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "reward_std": 0.0,
+      "update_applied": false
+    }
+  ],
+  "updates_applied": 1
+}

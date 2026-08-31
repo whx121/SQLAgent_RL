@@ -1,0 +1,24 @@
+{
+  "db_id": "northwind_sqlite_v1",
+  "source_url": "https://github.com/jpwhite3/northwind-SQLite3",
+  "license": "MIT",
+  "database_file": "database/northwind.sqlite",
+  "sha256": "2f4f5c68dfcd33ba27373eae48c7a4869800c68095ee0f9f0da494f83382a877",
+  "frozen_at": "2026-08-28",
+  "read_only": true,
+  "table_row_counts": {
+    "Categories": 8,
+    "CustomerCustomerDemo": 0,
+    "CustomerDemographics": 0,
+    "Customers": 93,
+    "EmployeeTerritories": 49,
+    "Employees": 9,
+    "Order Details": 609283,
+    "Orders": 16282,
+    "Products": 77,
+    "Regions": 4,
+    "Shippers": 3,
+    "Suppliers": 29,
+    "Territories": 53
+  }
+}

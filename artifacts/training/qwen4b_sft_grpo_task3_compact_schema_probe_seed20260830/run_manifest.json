@@ -1,0 +1,15 @@
+{
+  "framework": "queryforge_v2_harness_grpo",
+  "model_path": "/media/amers/SSD_part2/Qwen3.5-4B",
+  "sft_adapter": "artifacts/training/qwen4b_sft_seed20260829/checkpoint-final",
+  "train_file": "/media/amers/SSD_part1/whx/LLM_learn/agentic_RL/SQLAgent_RL/queryforge_v2/artifacts/task_sets/northwind_structured_v4_clear_language/northwind_train.jsonl",
+  "train_sha256": "1da3d910658cf35acea338f9fb9820f8fee88dfe7c32ea6c85e7f5977f3bbc4b",
+  "seed": 20260830,
+  "group_size": 4,
+  "reward": "final+1 schema_first+.1 valid_sql+.05 invalid_action-.05 extra_step-.02",
+  "steps": 3,
+  "kl_beta": 0.0,
+  "train_targets": "attention",
+  "trainable_parameters": 3145728,
+  "schema_mode": "compact-index"
+}

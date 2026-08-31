@@ -1,0 +1,18 @@
+{
+  "episodes": 40,
+  "final_success_rate": 0.225,
+  "protocol_valid_rate": 0.625,
+  "schema_first_rate": 1.0,
+  "valid_sql_rate": 0.825,
+  "invalid_action_rate": 0.284,
+  "average_tool_steps": 6.08,
+  "status_counts": {
+    "wrong_answer": 11,
+    "success": 9,
+    "step_limit": 20
+  },
+  "model_path": "/media/amers/SSD_part2/Qwen3.5-4B",
+  "adapter_path": null,
+  "task_file": "artifacts/task_sets/northwind_structured_v4_clear_language/northwind_compositional_ood.jsonl",
+  "temperature": 0.0
+}

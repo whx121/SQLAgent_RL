@@ -1,0 +1,17 @@
+{
+  "episodes": 40,
+  "final_success_rate": 0.9,
+  "protocol_valid_rate": 1.0,
+  "schema_first_rate": 1.0,
+  "valid_sql_rate": 1.0,
+  "invalid_action_rate": 0.0,
+  "average_tool_steps": 3.0,
+  "status_counts": {
+    "success": 36,
+    "wrong_answer": 4
+  },
+  "model_path": "/media/amers/SSD_part2/Qwen3.5-4B",
+  "adapter_path": "artifacts/training/qwen4b_sft_seed20260829/checkpoint-final",
+  "task_file": "artifacts/task_sets/northwind_structured_v4_clear_language/northwind_iid_test.jsonl",
+  "temperature": 0.0
+}

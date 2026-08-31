@@ -1,0 +1,60 @@
+{
+  "task_version": "northwind_structured_v4_clear_language",
+  "created_at": "2026-08-29",
+  "seed": 20260829,
+  "database_sha256": "2f4f5c68dfcd33ba27373eae48c7a4869800c68095ee0f9f0da494f83382a877",
+  "split_policy": {
+    "train_iid": "same task families, disjoint 70/30 real entity values within every parameter pool",
+    "compositional_ood": "query structures are absent from train, including anti-joins, correlated subqueries, HAVING and multi-table temporal ranking"
+  },
+  "counts": {
+    "train": 140,
+    "iid_test": 40,
+    "compositional_ood": 40
+  },
+  "files": {
+    "train": "northwind_train.jsonl",
+    "iid_test": "northwind_iid_test.jsonl",
+    "compositional_ood": "northwind_compositional_ood.jsonl"
+  },
+  "task_families": {
+    "train": [
+      "average_freight_by_employee",
+      "average_freight_by_ship_country",
+      "average_price_by_category",
+      "average_price_by_supplier",
+      "customer_count_by_city",
+      "customer_count_by_contact_title",
+      "customer_count_by_country",
+      "customer_list_by_country",
+      "freight_by_customer_country",
+      "highest_price_by_category",
+      "latest_order_by_customer",
+      "order_count_by_customer_country",
+      "order_count_by_employee",
+      "order_count_by_ship_country",
+      "orders_by_customer",
+      "product_count_by_category",
+      "product_count_by_supplier",
+      "product_list_by_category",
+      "product_list_by_supplier",
+      "reorder_level_by_category",
+      "stock_by_category",
+      "total_freight_by_customer"
+    ],
+    "compositional_ood": [
+      "categories_above_price_threshold",
+      "countries_with_min_customers",
+      "customers_after_year",
+      "customers_buying_two_categories",
+      "customers_without_orders_by_country",
+      "employees_with_min_orders",
+      "products_above_category_average",
+      "suppliers_with_min_products",
+      "top_category_revenue_by_country",
+      "top_category_revenue_by_year",
+      "top_customer_by_country",
+      "top_freight_customer_by_year"
+    ]
+  }
+}

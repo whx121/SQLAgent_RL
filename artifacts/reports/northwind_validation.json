@@ -1,0 +1,305 @@
+{
+  "passed": 60,
+  "tasks": [
+    {
+      "task_id": "northwind_compositional_ood_00001",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_compositional_ood_00002",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_compositional_ood_00003",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_compositional_ood_00004",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_compositional_ood_00005",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_compositional_ood_00006",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_compositional_ood_00007",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_compositional_ood_00008",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_compositional_ood_00009",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_compositional_ood_00010",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_iid_test_00001",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_iid_test_00002",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_iid_test_00003",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_iid_test_00004",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_iid_test_00005",
+      "status": "passed",
+      "row_count": 13
+    },
+    {
+      "task_id": "northwind_iid_test_00006",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_iid_test_00007",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_iid_test_00008",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_iid_test_00009",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_iid_test_00010",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00001",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00002",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00003",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00004",
+      "status": "passed",
+      "row_count": 5
+    },
+    {
+      "task_id": "northwind_train_00005",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00006",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00007",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00008",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00009",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00010",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00011",
+      "status": "passed",
+      "row_count": 2
+    },
+    {
+      "task_id": "northwind_train_00012",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00013",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00014",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00015",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00016",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00017",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00018",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00019",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00020",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00021",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00022",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00023",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00024",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00025",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00026",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00027",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00028",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00029",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00030",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00031",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00032",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00033",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00034",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00035",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00036",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00037",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00038",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00039",
+      "status": "passed",
+      "row_count": 1
+    },
+    {
+      "task_id": "northwind_train_00040",
+      "status": "passed",
+      "row_count": 1
+    }
+  ]
+}

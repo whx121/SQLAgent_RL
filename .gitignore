@@ -1,0 +1,42 @@
+# Local credentials edited by the experiment operator.
+/media/amers/SSD_part1/whx/LLM_learn/agentic_RL/SQLAgent_RL/queryforge_v2/local_settings.py/local_settings.py
+local_settings.py
+.env
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Large model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Checkpoints
+checkpoints/
+checkpoint/
+outputs/
+
+# Dataset
+data/
+datasets/
+
+# Logs
+logs/
+*.log
+
+# WandB
+wandb/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
